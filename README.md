@@ -117,3 +117,4 @@ The browser tests restrict HTTP requests to the local app origin. They simulate 
 - PATCH and DELETE /api/projects/:id accept a JSON body with the new name or the current name for deletion. SQLite records pending file cleanup in the same transaction as project removal. The server retries incomplete deletions on startup.
 # annota
 # annota
+# annota
