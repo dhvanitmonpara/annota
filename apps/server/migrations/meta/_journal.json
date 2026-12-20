@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797740203183,
+      "tag": "0000_lumpy_spitfire",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797740781716,
+      "tag": "0001_moaning_lockjaw",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797741701309,
+      "tag": "0002_chief_shape",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797742353323,
+      "tag": "0003_furry_mongoose",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797743037106,
+      "tag": "0004_lovely_legion",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797756098571,
+      "tag": "0005_fluffy_switch",
+      "breakpoints": true
+    }
+  ]
+}

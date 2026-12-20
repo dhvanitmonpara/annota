@@ -1,0 +1,29 @@
+{
+  "name": "annota",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web 'npm run dev -w apps/server' 'npm run dev -w apps/web'",
+    "build": "npm run build --workspaces",
+    "start": "node apps/server/dist/index.js",
+    "test": "vitest run apps",
+    "test:e2e": "playwright test",
+    "db:generate": "npm run generate -w apps/server"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "@types/yazl": "^3.3.1",
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "yazl": "^3.3.1"
+  }
+}

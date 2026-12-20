@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@theme {
+  --color-panel: #17181c;
+  --color-line: #2b2c33;
+  --color-muted: #a1a2af;
+  --color-accent: #b39aff;
+}
+body {
+  font-family: "Inter Variable", sans-serif;
+  background: var(--color-panel);
+  color: #f4f4f7;
+  font-size: 13px;
+  color-scheme: dark;
+  accent-color: #805bee;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.lucide {
+  flex-shrink: 0;
+  stroke-width: 1.8;
+}
+.lucide[width="24"] {
+  width: 17px;
+  height: 17px;
+}
+.grid-bg {
+  background-image: radial-gradient(circle, #292a32 0.85px, transparent 1px);
+  background-position: center;
+  background-size: 22px 22px;
+}
+h1 {
+  @apply text-2xl font-semibold tracking-tight mb-2 break-words;
+}
+.row {
+  @apply flex items-center gap-3 w-full h-9 px-3 text-[#b8b9c3] font-medium rounded-md hover:bg-white/5 hover:text-white;
+}
+.row[aria-current="true"] {
+  background: #29243e;
+  color: #bca9ff;
+}
+kbd {
+  @apply text-xs rounded border border-[#393a41] px-1.5 py-0.5 text-muted;
+}
