@@ -116,3 +116,4 @@ The browser tests restrict HTTP requests to the local app origin. They simulate 
 - `apps/server/src/adapters/` contains independent detection adapters. The dataset services validate metadata, stage files and stream ZIP output.
 - PATCH and DELETE /api/projects/:id accept a JSON body with the new name or the current name for deletion. SQLite records pending file cleanup in the same transaction as project removal. The server retries incomplete deletions on startup.
 # annota
+# annota
